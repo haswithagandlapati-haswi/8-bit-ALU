@@ -1,0 +1,14 @@
+
+### Expected output
+
+For the testbench above, you should see results such as:
+
+```text
+Time=0  | A=20 | B=10 | Sel=000 | Output=30  | Carry=0
+Time=10 | A=20 | B=10 | Sel=001 | Output=10  | Carry=0
+Time=20 | A=204 | B=170 | Sel=010 | Output=136 | Carry=0
+Time=30 | A=204 | B=170 | Sel=011 | Output=238 | Carry=0
+Time=40 | A=204 | B=170 | Sel=100 | Output=102 | Carry=0
+Time=50 | A=204 | B=0 | Sel=101 | Output=51 | Carry=0
+Time=60 | A=15 | B=0 | Sel=110 | Output=30 | Carry=0
+Time=70 | A=240 | B=0 | Sel=111 | Output=120 | Carry=0
